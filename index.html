@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngày Ta ...</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="background-layer"></div>
+  <div class="background-stars"></div>
+
+  <main class="page-shell">
+    <section class="login-card" id="loginCard">
+      <div class="card-header">
+        <div class="profile-avatar">
+          <img src="a.jpg" alt="Ảnh đại diện" />
+        </div>
+        <div>
+          <p class="small-label">Hello</p>
+          <h1>Hello </h1>
+        </div>
+      </div>
+
+      <div class="profile-password-row">
+        <div class="profile-avatar profile-avatar--small">
+          <img src="b.jpg" alt="Ảnh đại diện" />
+        </div>
+
+        <div class="field-group">
+          <label for="password"><center>Click </center></label>
+          <input id="password" type="password" placeholder="Nhấp vào đây để nhập PIN" readonly />
+          <span class="hint-text"><center>Nhấn vào để nhập mã PIN</center></span>
+        </div>
+      </div>
+
+      <p class="email-text">
+        Liên hệ: <a class="email-link" href="mailto:youremail@example.com">namvipro2k8@example.com</a>
+      </p>
+    </section>
+
+    <section class="pin-card hidden" id="pinCard">
+      <h2>Ngày Ta ...</h2>
+      <div class="pin-indicators" aria-label="Mã PIN">
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+      </div>
+
+      <div class="pin-keypad">
+        <button type="button" class="key">1</button>
+        <button type="button" class="key">2</button>
+        <button type="button" class="key">3</button>
+        <button type="button" class="key">4</button>
+        <button type="button" class="key">5</button>
+        <button type="button" class="key">6</button>
+        <button type="button" class="key">7</button>
+        <button type="button" class="key">8</button>
+        <button type="button" class="key">9</button>
+        <button type="button" class="key key--action" data-action="clear">X</button>
+        <button type="button" class="key">0</button>
+        <button type="button" class="key key--action" data-action="back">←</button>
+      </div>
+
+      <p class="hint-text hint-text--center">Gợi ý: Ngày cuối ! </p>
+      <button type="button" class="card-close" id="cardClose">Trở lại</button>
+    </section>
+
+    <section class="success-card hidden" id="successCard">
+      <div class="success-grid">
+        <div class="success-text">
+          <p class="small-label"></p>
+          <h2><center>Gửi b,</center></h2>
+          <h2>Cô Gái mạnh mẽ nhỏ bé</h2>
+          <p>Tớ vẫn thường tự hỏi, một người nhỏ bé như b sao lại có sức mạnh lớn lao đến thế? Sức mạnh để khiến trái tim Tớ lỗi nhịp, để mỗi suy nghĩ trong đầu Tớ đều gọi tên b....</p>
+          <p class="hint-text">Cào nhẹ tấm thẻ để xem điều bất ngờ...</p>
+        </div>
+
+        <div class="success-frame">
+          <div class="frame-viewport" id="frameViewport">
+            <div class="frame-image"></div>
+            <canvas id="scratchCanvas" class="scratch-canvas"></canvas>
+            <div class="scratch-hint" id="scratchHint">Kéo hoặc giữ để tiết lộ ảnh</div>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="card-close" id="successClose">Trở lại</button>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
