@@ -1,4 +1,4 @@
-﻿const passwordField = document.getElementById('password');
+const passwordField = document.getElementById('password');
 const loginCard = document.getElementById('loginCard');
 const pinCard = document.getElementById('pinCard');
 const successCard = document.getElementById('successCard');
@@ -147,3 +147,17 @@ if (scratchCanvas) {
 
 cardClose.addEventListener('click', showLoginCard);
 successClose.addEventListener('click', showLoginCard);
+
+document.addEventListener('contextmenu', (event) => {
+  event.preventDefault();
+});
+
+document.addEventListener('keydown', (event) => {
+  const key = event.key.toUpperCase();
+  const isF12 = key === 'F12';
+  const isInspect = event.ctrlKey && event.shiftKey && ['I', 'C', 'J'].includes(key);
+  const isViewSource = event.ctrlKey && key === 'U';
+  if (isF12 || isInspect || isViewSource) {
+    event.preventDefault();
+  }
+});
